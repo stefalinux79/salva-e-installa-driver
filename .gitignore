@@ -1,0 +1,21 @@
+# Build output
+bin/
+obj/
+*.pdb
+*.exe
+
+# Non ignorare il binario gia' presente nel repo (vedi .gitattributes)
+!SalvaInstallaDriver.exe
+
+# Log e file temporanei
+*.log
+*.tmp
+*.bak
+*.user
+*.suo
+.vs/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
