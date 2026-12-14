@@ -795,9 +795,9 @@ namespace SalvaInstallaDriver
             }
         }
 
-        private void RefreshButton_Click(object sender, EventArgs e)
+        private async void RefreshButton_Click(object sender, EventArgs e)
         {
-            RefreshDriversAsync();
+            await RefreshDriversAsync();
         }
 
         private void SelectAllButton_Click(object sender, EventArgs e)
@@ -1003,9 +1003,9 @@ namespace SalvaInstallaDriver
             MessageBox.Show(this, text, "Dettagli driver", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 
-        private void MainForm_KeyDown(object sender, KeyEventArgs e)
+        private async void MainForm_KeyDown(object sender, KeyEventArgs e)
         {
-            if (e.KeyCode == Keys.F5 && !busy) RefreshDriversAsync();
+            if (e.KeyCode == Keys.F5 && !busy) await RefreshDriversAsync();
             if (e.Control && e.KeyCode == Keys.E && !busy) CsvButton_Click(sender, EventArgs.Empty);
         }
 

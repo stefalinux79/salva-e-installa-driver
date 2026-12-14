@@ -90,7 +90,7 @@ namespace SalvaInstallaDriver
             try
             {
                 List<DriverInfo> drivers = DriverService.Enumerate();
-                Console.WriteLine("Driver;INF originale;Produttore;Classe;Versione;Firmatario");
+                Console.WriteLine("Driver\tINF originale\tProduttore\tClasse\tVersione\tFirmatario");
                 foreach (DriverInfo driver in drivers)
                 {
                     Console.WriteLine(driver.Published + "\t" + driver.Original + "\t" + driver.Provider + "\t" + driver.ClassName + "\t" + driver.Version + "\t" + driver.Signer);
